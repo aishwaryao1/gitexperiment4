@@ -1,2 +1,7 @@
 this is the originnal file.
+<<<<<<< HEAD
 remote developer added this line1
+=======
+local developer added this line
+
+>>>>>>> 18aea15 (local developer uddate)
